@@ -21,7 +21,7 @@ We planned it with the Devpost Learn `plan-lens` skill pack (`devpost/design-bri
 
 ## Challenges
 - Reach first: our first Round 2 project found controls out of reach only after building, so reach was a done criterion here from the start. Everything sits within about 60 cm of a seated user, and the IK test passed on its first run.
-- Compartment-sized targets: in the preview, the IK hand reaching a compartment sometimes registers on the neighbor to the east. Opening a gap between the colliders did not fix it. The presses in the tests are simulated SIK pinches, and precise pinching on real 4 cm compartments stays an open risk.
+- Compartment-sized targets: in the preview, the IK hand reaching a compartment sometimes registers on the neighbor to the east. Opening a gap between the colliders did not fix it. A judge saw the same thing, so the compartment you should fill next (including a skipped one the card sends you back to) now has a pinch target 1.5 times its 4 cm pitch, and a hand near the shared edge picks it first; every other compartment keeps the 4 cm target, so a pinch in the middle of a wrong one is still refused. This is unit-tested, not tried on glasses, and precise pinching on real compartments stays an open risk.
 - A skipped compartment that a later medicine also lights has to show the current medicine's state while lit and go back to amber after.
 
 ## What we learned
